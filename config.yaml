@@ -5,6 +5,9 @@ course:
     - RNCP37873
   RNCPBloc: []
   timing: 5
+  location: "mixte" ## facultatif : "présentiel", "distanciel" ou "mixte" (défaut : "mixte")
+  supervision: "formateur" ## facultatif : "formateur" (avec formateur ou formatrice), "autonomie",
+                           ## ou "autoformation" (auto-formation connexe à un cours) ; défaut : "formateur"
 
 credits:
   authors:
